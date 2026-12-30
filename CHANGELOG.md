@@ -2,6 +2,27 @@
 
 Changelog of rimfrost-adapter-identity.
 
+## 0.1.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([19662](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/19662262ad7ab43) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 ([c660d](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/c660d976b373243) renovate[bot])  
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.1.2 ([bef83](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/bef838c24d4b485) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([369c6](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/369c67105eabe8c) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([3f61b](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/3f61b08a8807282) renovate[bot])  
+## rimfrost-1_3 (2026-11-11)
+
+### Bug Fixes
+
+-  **deps**  update dependency org.immutables:bom to v2.12.3 ([1a30e](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/1a30ee4708a7fe9) renovate[bot])  
+
 ## 0.0.2 (2026-11-11)
 
 ### Bug Fixes
