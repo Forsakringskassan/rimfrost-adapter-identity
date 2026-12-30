@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-adapter-identity.
 
+## 0.1.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-service-identity-openapi-jaxrs-spec to 0.0.2 ([67c20](https://github.com/Forsakringskassan/rimfrost-adapter-identity/commit/67c20dc905eb312) Ulf Slunga)  
+
 ## 0.1.0 (2026-12-28)
 
 ### Features
